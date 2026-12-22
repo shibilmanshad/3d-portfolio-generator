@@ -31,6 +31,8 @@
       <section id="profile" class="panel" aria-label="Profile">
         <h2>Personal details</h2>
         <label>Full name<input data-field="name" maxlength="80" autocomplete="name"></label>
+        <label>Profile photo <small>JPG, PNG or WebP</small><input id="photo-file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+        <button id="remove-photo" class="text-button" type="button">Remove photo</button>
         <label>Professional title<input data-field="role" maxlength="100"></label>
         <label>About you<textarea data-field="bio" rows="4" maxlength="500"></textarea></label>
         <label>Location<input data-field="location" maxlength="80"></label>
