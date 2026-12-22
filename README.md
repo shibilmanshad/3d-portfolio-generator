@@ -6,6 +6,25 @@
 
 3D Portfolio Generator is a modern, browser-based portfolio builder that generates responsive, interactive 3D personal websites. It uses standard HTML, CSS, and JavaScript with no build step, dependencies, backend, API keys, or external assets.
 
+## Who is this for, and why use it?
+
+Want a portfolio online but don't want to build one from scratch? Fill in your details, add a photo and your projects, pick a theme and export a finished page.
+
+**It's for:**
+- **Students and freshers** who need something to share with job applications.
+- **Developers, designers and data professionals** who want their skills and projects on one page.
+- **Freelancers** who need a simple page to send to clients.
+- **Beginners in web development** who want a small, readable project to learn from.
+
+**Why it's useful:**
+- No sign-up, backend or installation needed to use the live demo.
+- Your details stay in your browser until you export or publish them.
+- You get a single HTML file that you own and can host anywhere.
+- It adapts to desktop and mobile screens.
+
+**What it isn't:**
+It creates a single-page portfolio from one template with four color themes. It has no blog, project image gallery, contact form or drag-and-drop design. If you need those, a full website builder will suit you better.
+
 ## Features
 
 - Live desktop and mobile portfolio preview
