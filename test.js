@@ -1,4 +1,4 @@
-Gconst test = require("node:test");
+const test = require("node:test");
 const assert = require("node:assert/strict");
 require("./portfolio.js");
 const { example, normalize, generate, safeUrl, safeEmail } = globalThis.Portfolio;
