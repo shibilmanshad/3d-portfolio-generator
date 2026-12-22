@@ -39,6 +39,7 @@
     });
     renderProjects();
     renderThemes();
+    $("#remove-photo").hidden = !state.photo;
   }
   function renderProjects() {
     const list = $("#project-fields");
@@ -132,6 +133,29 @@
     });
     $("#preview-stage").classList.toggle("mobile", button.dataset.size === "mobile");
   }));
+  $("#photo-file").addEventListener("change", async event => {
+    const file = event.target.files[0];
+    event.target.value = "";
+    if (!file) return;
+    try {
+      const image = await createImageBitmap(file);
+      const side = Math.min(image.width, image.height);
+      const canvas = document.createElement("canvas");
+      canvas.width = canvas.height = 400;
+      const context = canvas.getContext("2d");
+      context.fillStyle = "#fff";
+      context.fillRect(0, 0, 400, 400);
+      context.drawImage(image, (image.width - side) / 2, (image.height - side) / 2, side, side, 0, 0, 400, 400);
+      state.photo = canvas.toDataURL("image/jpeg", 0.85);
+      $("#remove-photo").hidden = false;
+      changed(); notice("Photo added.");
+    } catch { notice("Could not read that image."); }
+  });
+  $("#remove-photo").addEventListener("click", () => {
+    state.photo = "";
+    $("#remove-photo").hidden = true;
+    changed();
+  });
   $("#add-project").addEventListener("click", () => {
     if (state.projects.length >= 20) return;
     state.projects.push({title:"",category:"",description:"",url:""});
